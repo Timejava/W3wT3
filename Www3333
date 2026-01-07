@@ -1,0 +1,36 @@
+
+
+Social Web Technology
+
+1. Design Implications and Features
+
+	•	Simple and clear design so users can understand it easily.
+	•	Features like chat, comments, and sharing.
+
+Why this is important:
+Easy design helps users use the app without confusion.
+
+2. Development Considerations
+
+	•	The system should work fast and not crash.
+	•	The app should work on different devices.
+
+Why this is important:
+Good development makes the app reliable and smooth.
+
+3. Implementation Issues
+
+	•	The app should work on all browsers.
+	•	Updates should not cause problems.
+
+Why this is important:
+Problems in implementation can stop users from using the app.
+
+4. Security and Risk
+
+	•	Users must log in safely.
+	•	User information should be protected.
+
+Why this is important:
+Security keeps users safe and builds trust.
+
